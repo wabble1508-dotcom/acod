@@ -140,7 +140,7 @@ NAV = [
 SECTION_OF = {"galerie.html": "aktuelles.html", "mitglieder.html": "ueber-uns.html", "koordination.html": "ueber-uns.html", "partner.html": "ueber-uns.html", "politisches-engagement.html": "was-wir-tun.html"}
 SECTION_OF.update({f"projekt-{p['slug']}.html": "projekte.html" for p in PROJEKTE})
 
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap">'
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">'
 WORDMARK = '<span class="wordmark" aria-hidden="true">AC<span class="o-check">o<svg viewBox="0 0 40 40"><path d="M6 21 L16 31 L36 6"/></svg></span>D</span>'
 EXT = 'target="_blank" rel="noopener"'
 
@@ -165,8 +165,9 @@ def header(current):
 </div></div>
 <header class="site"><div class="wrap">
   <a class="logo" href="index.html" aria-label="ACoD Startseite">
-    {WORDMARK}
-    <span class="logo-text">Afrikanische Community<br>in Dortmund</span>
+    <img class="logo-img on-light" src="assets/img/logo/acod-logo-klein.png" alt="ACoD Logo" width="360" height="368">
+    <img class="logo-img on-dark" src="assets/img/logo/acod-logo-weiss-klein.png" alt="" width="360" height="368">
+    <span class="logo-text"><b>ACoD</b>Das Netzwerk der Afrikanischen<br>Community Dortmund</span>
   </a>
   <nav class="main" id="nav" aria-label="Hauptmenü"><ul>{nav_html(current)}</ul></nav>
   <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
@@ -192,7 +193,7 @@ def footer():
 <footer>
   <div class="wrap grid">
     <div class="stack" style="gap:.6rem">
-      <h3>ACoD</h3>
+      <img class="foot-logo" src="assets/img/logo/acod-logo-weiss-klein.png" alt="ACoD Logo" width="360" height="368">
       <p>{contact_lines()}</p>
       <p>„Wir sind eine Gemeinschaft!“</p>
     </div>
@@ -211,7 +212,9 @@ def page(filename, title, body, description):
 <meta name="description" content="{e(description)}">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(description)}">
-<meta property="og:image" content="assets/img/gruppenfoto-2020.jpg">
+<meta property="og:image" content="assets/img/logo/acod-logo-512.png">
+<link rel="icon" type="image/png" href="assets/img/logo/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/logo/favicon.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 {FONTS}
 <link rel="stylesheet" href="assets/style.css">'''
@@ -313,7 +316,7 @@ def build():
     page("index.html", "Start", f'''
 <div class="hero"><div class="wrap">
   <div>
-    <p class="eyebrow">Afrikanische Community in Dortmund · seit 2020</p>
+    <p class="eyebrow">Das Netzwerk der Afrikanischen Community Dortmund · seit 2020</p>
     <h1>Wir sind eine Gemeinschaft!</h1>
     <p class="lead">Wir verbinden Menschen afrikanischer Herkunft in Dortmund, begleiten Familien beim Ankommen und bringen die Stimme der Community in die Stadtpolitik.</p>
     <div class="hero-actions"><a class="btn btn-donate" href="spenden.html">Jetzt unterstützen</a><a class="btn btn-ghost" href="projekte.html">Unsere Projekte</a></div>
@@ -375,6 +378,7 @@ def build():
       <div class="values"><span>Gemeinschaft</span><span>Teilhabe</span><span>Respekt</span><span>Solidarität</span><span>Bildung</span></div>
     </div>
     <div class="stack">
+      <figure class="brand-figure"><img class="on-light logo-img" style="height:auto" src="assets/img/logo/acod-logo.png" alt="ACoD Logo: Afrika mit dem Dortmunder U, darunter ACoD – Das Netzwerk der Afrikanischen Community Dortmund" width="1140" height="1166"><img class="on-dark logo-img" style="height:auto" src="assets/img/logo/acod-logo-weiss.png" alt="" width="1140" height="1166"><figcaption>Unser Logo verbindet Afrika und Dortmund: Mitten im Kontinent steht das Dortmunder U.</figcaption></figure>
       <figure class="flyer"><img src="assets/img/gruppenfoto-2020.jpg" alt="Gruppenfoto der ACoD-Mitglieder 2020" width="785" height="278"><figcaption>Das Team von ACoD zur Integrationsratswahl 2020</figcaption></figure>
       <h2>Unser Weg</h2>
       <ol class="timeline">

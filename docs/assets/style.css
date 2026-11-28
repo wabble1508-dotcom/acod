@@ -1,35 +1,37 @@
-/* ACoD e.V. – gemeinsames Stylesheet
-   Layout: sticky Vereins-Menü mit Untermenüs, Stoffmuster-Band als Erkennungszeichen, Inhalte in 1120px-Spalte */
+/* ACoD – gemeinsames Stylesheet
+   Gestaltung nach dem Logo: Schwarz auf Papierweiß, Ocker als einziger Akzent, geometrische Schrift (Montserrat) */
 :root {
-  --bg: #F5F6F0;
+  --bg: #F3F1EC;
   --surface: #FFFFFF;
-  --ink: #15211B;
-  --muted: #56645C;
-  --line: #DCE0D6;
-  --green: #1B5E47;
-  --green-soft: #E2EEE8;
-  --saffron: #F2C230;
-  --clay: #B8195C;
+  --ink: #141414;
+  --muted: #5E5A53;
+  --line: #DCD8CF;
+  --green: #141414;
+  --green-soft: #E8E4DB;
+  --saffron: #C8962E;
+  --clay: #141414;
   --clay-ink: #FFFFFF;
-  --hero: #0E2B25;
-  --hero-fg: #F3F6F2;
-  --logo: #162925;
-  --font-display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
+  --hero: #141414;
+  --hero-fg: #F3F1EC;
+  --logo: #141414;
+  --logo-light: block;
+  --logo-dark: none;
+  --font-display: "Montserrat", "Century Gothic", "Trebuchet MS", system-ui, sans-serif;
   --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --wrap: 1120px;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0F1714; --logo: #E9EEE8; --surface: #18221C; --ink: #E9EEE8; --muted: #A2B0A7; --line: #2C3A32;
-    --green: #5FC198; --green-soft: #1C3328; --saffron: #F4C84A; --clay: #E0447F; --clay-ink: #FFFFFF;
-    --hero: #0A1F1A; --hero-fg: #E9EEE8; color-scheme: dark;
+    --bg: #121211; --surface: #1C1B19; --ink: #EDEAE3; --muted: #A8A39A; --line: #34322E;
+    --green: #EDEAE3; --green-soft: #262420; --saffron: #D9A845; --clay: #EDEAE3; --clay-ink: #141414;
+    --hero: #0A0A0A; --hero-fg: #EDEAE3; --logo: #EDEAE3; --logo-light: none; --logo-dark: block; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0F1714; --logo: #E9EEE8; --surface: #18221C; --ink: #E9EEE8; --muted: #A2B0A7; --line: #2C3A32;
-  --green: #5FC198; --green-soft: #1C3328; --saffron: #F4C84A; --clay: #E0447F; --clay-ink: #FFFFFF;
-  --hero: #0A1F1A; --hero-fg: #E9EEE8; color-scheme: dark;
+  --bg: #121211; --surface: #1C1B19; --ink: #EDEAE3; --muted: #A8A39A; --line: #34322E;
+  --green: #EDEAE3; --green-soft: #262420; --saffron: #D9A845; --clay: #EDEAE3; --clay-ink: #141414;
+  --hero: #0A0A0A; --hero-fg: #EDEAE3; --logo: #EDEAE3; --logo-light: none; --logo-dark: block; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 90px; }
@@ -55,9 +57,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .stack { display: grid; gap: 1rem; align-content: start; }
 
 /* Stoffmuster-Band */
-.pattern { height: 14px; background:
-  repeating-linear-gradient(135deg, var(--saffron) 0 10px, transparent 10px 20px),
-  repeating-linear-gradient(45deg, var(--green) 0 10px, var(--clay) 10px 20px); }
+.pattern { height: 8px; background: repeating-linear-gradient(90deg, var(--ink) 0 64px, var(--saffron) 64px 72px); }
 
 /* Topbar + Header */
 .topbar { background: var(--hero); color: var(--hero-fg); font-size: .85rem; }
@@ -134,7 +134,7 @@ nav.main .sub a { font-weight: 500; }
 .council { grid-template-columns: 1fr auto; align-items: center; gap: 2.5rem; }
 @media (max-width: 760px) { .council { grid-template-columns: 1fr; } }
 .langs { font-weight: 700; color: var(--ink); }
-.council-badge { display: grid; justify-items: center; align-content: center; width: 200px; aspect-ratio: 4 / 5; max-width: 100%; background: var(--clay); color: #FFFFFF; text-decoration: none; border-radius: 6px; line-height: 1; padding: 1rem; }
+.council-badge { display: grid; justify-items: center; align-content: center; width: 200px; aspect-ratio: 4 / 5; max-width: 100%; background: var(--clay); color: var(--clay-ink); text-decoration: none; border-radius: 6px; line-height: 1; padding: 1rem; }
 .council-badge span { font: 700 1.8rem var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
 .council-badge b { font: 800 7.5rem/0.95 var(--font-display); }
 .council-badge small { font-size: .8rem; text-align: center; margin-top: .5rem; opacity: .9; }
@@ -351,3 +351,20 @@ footer p { opacity: .8; font-size: .95rem; }
 .theme.join p { color: color-mix(in srgb, var(--hero-fg) 78%, transparent); }
 .theme.join .more { color: var(--saffron); }
 .avatar svg { opacity: .55; }
+
+/* Logo */
+.logo-img { height: 62px; width: auto; }
+.logo-img.on-light { display: var(--logo-light); }
+.logo-img.on-dark { display: var(--logo-dark); }
+.logo-text { font-size: .8rem; line-height: 1.2; color: var(--muted); font-weight: 600; border-left: 2px solid var(--line); padding-left: .7rem; }
+.logo-text b { display: block; font: 800 1.15rem/1.1 var(--font-display); color: var(--ink); letter-spacing: .01em; }
+.foot-logo { width: 120px; height: auto; margin-bottom: .4rem; }
+.brand-figure { margin: 0; display: grid; gap: .6rem; justify-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.6rem; }
+.brand-figure img { width: min(260px, 100%); height: auto; }
+.brand-figure figcaption { color: var(--muted); font-size: .92rem; text-align: center; max-width: 42ch; }
+h1, h2, h3 { letter-spacing: -.015em; }
+.eyebrow { letter-spacing: .16em; }
+@media (max-width: 480px) { .logo-img { height: 52px; } }
+/* Aktions-Buttons: Ocker mit schwarzer Schrift, lesbar auf hellen und dunklen Flächen */
+.btn-donate { background: var(--saffron); color: #141414; }
+.logo-text { white-space: nowrap; }
