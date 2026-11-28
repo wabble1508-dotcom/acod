@@ -55,6 +55,17 @@ PROJEKTE = [
         "mitmachen": "Helfen Sie bei der Planung, kochen Sie mit oder bringen Sie Ihre Musik mit.",
     },
     {
+        "slug": "aci-wahl-2025", "t": "ACI-Wahl 2025: Mandat bis 2030", "s": "laufend", "art": "art-d", "cat": "Politische Teilhabe",
+        "img": "assets/img/flyer-aci-wahl-2025.jpg", "laufzeit": "Mandat 2025–2030",
+        "d": "Am 14. September 2025 ist ACoD erneut als Liste 4 angetreten. Seitdem vertritt Biraan S. N. J. Bah die Community im Ausschuss für Chancengerechtigkeit und Integration, für eine Wahlperiode von fünf Jahren bis 2030.",
+        "lage": "Der Ausschuss für Chancengerechtigkeit und Integration (ACI) vertritt die Interessen der Menschen mit Einwanderungsgeschichte in Dortmund. Die afrikanische Community braucht dort eine eigene, starke Stimme.",
+        "tun": ["Kandidatur als Liste 4 bei der Wahl am 14. September 2025 unter dem Motto „Gemeinsam gestalten!“", "Mehrsprachiger Wahlaufruf: Geh wählen! · Vote! · Allez voter! und auf Arabisch", "Biraan S. N. J. Bah vertritt ACoD als stimmberechtigtes Mitglied im ACI", "Umsetzung unseres Wahlprogramms während der Wahlperiode bis 2030"],
+        "ziele": ["Mehr Mitbestimmung für die afrikanische Community in der Stadtpolitik", "Ein Afro-Zentrum Dortmund als Anlaufstelle", "Eine Arbeitsgruppe Afrika zur Vernetzung"],
+        "kandidaten": ["Biraan Bah", "Gina Suzama", "Bintou Bojang", "Condé Karamba", "Glen Akama Eseme", "Ejike Anthony"],
+        "programm": "WAHLPROGRAMM",
+        "mitmachen": "Sie haben ein Anliegen für den Ausschuss? Schreiben Sie uns, wir bringen es ein.",
+    },
+    {
         "slug": "integrationsratswahl-2020", "t": "Integrationsratswahl 2020", "s": "abgeschlossen", "art": "art-d", "cat": "Politische Teilhabe",
         "img": "assets/img/flyer-integrationsratswahl-2020.jpg",
         "d": "Als Liste 4 ist ACoD zur Integrationsratswahl der Stadt Dortmund am 13. September 2020 angetreten.",
@@ -68,7 +79,7 @@ PROJEKTE = [
 NEWS = [
     ("Oktober 2026", "Verein", "Unsere neue Website ist online", "Hier finden Sie ab sofort unsere Themenschwerpunkte, Projekte, unser politisches Engagement und alle Wege, wie Sie mitmachen und spenden können."),
     ("17. Dezember 2025", "Politik", "Der neue ACI nimmt seine Arbeit auf", "Der Ausschuss für Chancengerechtigkeit und Integration der Stadt Dortmund hat sich konstituiert. Für ACoD ist Biraan S. N. J. Bah stimmberechtigtes Mitglied."),
-    ("14. September 2025", "Politik", "Wahl zum Ausschuss für Chancengerechtigkeit und Integration", "Dortmund hat den ACI gewählt, die politische Vertretung der Menschen mit Einwanderungsgeschichte. ACoD ist mit Biraan S. N. J. Bah vertreten."),
+    ("14. September 2025", "Politik", "ACoD tritt erneut als Liste 4 an", "Bei der Wahl zum Ausschuss für Chancengerechtigkeit und Integration kandidiert ACoD mit sechs Kandidierenden und einem Wahlprogramm in neun Punkten. Biraan S. N. J. Bah wird stimmberechtigtes Mitglied, das Mandat läuft bis 2030."),
     ("13. September 2020", "Integrationsrat", "ACoD tritt als Liste 4 an", "Bei der Integrationsratswahl der Stadt Dortmund kandidiert ACoD als Wahlliste der Afrikanischen Community: „Wir sind eine Gemeinschaft!“"),
 ]
 
@@ -76,7 +87,7 @@ NEWS = [
 # Politisches Engagement steht immer zuerst und hat eine eigene Seite.
 THEMEN = [
     {"id": "politik", "t": "Politisches Engagement", "href": "politisches-engagement.html",
-     "kurz": "Unsere Stimme in der Dortmunder Stadtpolitik: 2020 als Liste 4 im Integrationsrat, seit 2025 stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration.",
+     "kurz": "Unsere Stimme in der Dortmunder Stadtpolitik: 2020 und 2025 als Liste 4 angetreten, seit 2025 stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration, Mandat bis 2030.",
      "text": "ACoD ist als Wahlliste der Afrikanischen Community entstanden. Wir bringen die Anliegen afrikanischer Familien dorthin, wo in Dortmund über Integration und Teilhabe entschieden wird.",
      "punkte": ["Vertretung im Ausschuss für Chancengerechtigkeit und Integration (ACI)", "Anliegen der Community in Rat und Verwaltung einbringen", "Wahlaufrufe und Informationen in vielen Sprachen", "Haltung gegen Rassismus und Diskriminierung"]},
     {"id": "beraten", "t": "Beraten & begleiten", "projekt": "willkommenslotsen",
@@ -102,19 +113,48 @@ THEMEN = [
 ]
 
 # ---------------------------------------------------------------- Koordination
+# ---------------------------------------------------------------- Wahlprogramm 2025 (Liste 4)
+WAHLPROGRAMM = [
+    ("Repräsentation stärken", "Mehr Mitbestimmung und eine stärkere Stimme der afrikanischen Community in Stadtgremien. Förderung von Talenten und transparente Kommunikation."),
+    ("Bildung und Chancengleichheit", "Mehrsprachige Bildungsangebote, Mentoring für Jugendliche und Kampf gegen Diskriminierung."),
+    ("Wirtschaftliche Teilhabe", "Unterstützung afrikanischer Unternehmer*innen, Anerkennung von Abschlüssen und Coaching für Arbeitssuchende."),
+    ("Anti-Rassismus & Empowerment", "Ausbau antirassistischer Bildung, Schutz vor Polizeigewalt und Förderung von Kulturprojekten."),
+    ("Kulturelle Vielfalt", "Förderung kultureller Events und Schaffung von Begegnungsräumen."),
+    ("Gesundheit & Soziales", "Kultursensible Gesundheitsversorgung und Unterstützung bei psychischen Belastungen."),
+    ("Wohnungspolitik", "Einsatz gegen Diskriminierung und Förderung solidarischer Wohnprojekte."),
+    ("Afro-Zentrum Dortmund (AZD)", "Gründung eines Zentrums als Anlaufstelle für Beratung, Empowerment und Kultur."),
+    ("Arbeitsgruppe Afrika", "Gründung zur Vernetzung, für gemeinsame Projekte und zur Stärkung der Community."),
+]
+
+# Kontakt des politischen Vertreters (erscheint, sobald eingetragen)
+POLITIK_TEL = ""
+POLITIK_MAIL = ""
+
 # Keine Geschäftsführung: ACoD wird ehrenamtlich koordiniert.
 # Foto: Datei nach docs/assets/img/team/ legen und Dateinamen eintragen.
 KOORDINATION = [
     {"rolle": "Sprecher/in", "name": "", "foto": "", "text": "Vertritt ACoD nach außen und führt die Koordination."},
     {"rolle": "Stellvertretende/r Sprecher/in", "name": "", "foto": "", "text": "Unterstützt und vertritt die Sprecherin oder den Sprecher."},
+    {"rolle": "Stellvertretender Koordinator", "name": "Kevin Matuke", "foto": "", "text": "Unterstützt die Koordination des Netzwerks und vertritt sie bei Bedarf."},
     {"rolle": "Politischer Vertreter", "name": "Biraan S. N. J. Bah", "foto": "biraan-bah.jpg", "text": "Politischer Vertreter der Afrikanischen Community in Dortmund (ACoD) im Ausschuss für Chancengerechtigkeit und Integration (ACI) der Stadt Dortmund."},
+    {"rolle": "Schatzmeister/in", "name": "", "foto": "", "text": "Verantwortet Finanzen, Kasse und Spenden des Netzwerks."},
+    {"rolle": "Jugendkoordination", "name": "", "foto": "", "text": "Koordiniert die Angebote für Jugendliche und ist ihre Ansprechperson."},
     {"rolle": "Kulturbeauftragte/r", "name": "", "foto": "", "text": "Plant Feste, Begegnungen und kulturelle Angebote."},
-    {"rolle": "IT & Support", "name": "", "foto": "", "text": "Kümmert sich um Website, Social Media und digitale Werkzeuge."},
+    {"rolle": "IT, Support & Marketing", "name": "", "foto": "", "text": "Kümmert sich um Website, Social Media, Marketing und digitale Werkzeuge."},
 ]
 
 # ---------------------------------------------------------------- Mitgliedsorganisationen
 # ACoD ist ein Netzwerk. Einträge: ("Name", "https://website-oder-facebook", "kurze Beschreibung")
 MITGLIEDER = [
+    ("ERA for Empowerment & Development e.V.", "https://era-assos.org/", "Setzt sich in Dortmund und darüber hinaus für soziale Gerechtigkeit, Gleichberechtigung und internationale Zusammenarbeit ein."),
+    ("GFSA-DO – Gambians Family Sisters Association e.V.", "https://gfsa-do.org/", "Stärkt Frauen und setzt sich für Gleichberechtigung, Integration und Entwicklung ein."),
+    ("Jambaar Jegein Yi e.V.", "https://jambaar-jegein-yi.org/", "Von Frauen gambischer und senegalesischer Herkunft gegründet: starke Frauen, starke Familien, starke Gemeinschaft."),
+    ("Afrikanischen in Dortmund e.V.", "https://afrikdo.org/", "Persönliche Beratung, Betreuung und Begleitung für Migranten und Geflüchtete aus Subsahara-Afrika."),
+    ("KAHEF – Kamerun Heritage Foundation Dortmund e.V.", "https://kahef.org/", "Berät und begleitet Migranten und Geflüchtete und fördert Partnerschaften zwischen Deutschland und Kamerun."),
+    ("DJOLO e.V.", "https://djolo.de/", "Kulturverein für interkulturellen Austausch, afrikanische Musik, Tanz und Bildungsprogramme."),
+    ("Sonninkara Yagaru e.V.", "", ""),
+    ("Sonninko Nkafo e.V.", "", ""),
+    ("Champions Circle Club", "", ""),
 ]
 
 # ---------------------------------------------------------------- Partner
@@ -130,14 +170,14 @@ PARTNER = [
 # ---------------------------------------------------------------- Navigation
 NAV = [
     ("index.html", "Start", []),
-    ("ueber-uns.html", "Über ACoD", [("ueber-uns.html", "Wer wir sind"), ("mitglieder.html", "Mitgliedsorganisationen"), ("koordination.html", "Koordination"), ("partner.html", "Partner")]),
+    ("ueber-uns.html", "Über ACoD", [("ueber-uns.html", "Wer wir sind"), ("mitglieder.html", "Mitgliedsorganisationen"), ("team.html", "ACoD Team"), ("partner.html", "Partner")]),
     ("was-wir-tun.html", "Was wir tun", [(t.get("href") or f"was-wir-tun.html#{t['id']}", t["t"]) for t in THEMEN]),
     ("projekte.html", "Projekte", [("projekte.html#laufend", "Laufende Projekte"), ("projekte.html#abgeschlossen", "Abgeschlossene Projekte")]),
     ("aktuelles.html", "Aktuelles", [("aktuelles.html", "Neuigkeiten & Termine"), ("galerie.html", "Bilder & Videos")]),
     ("mitmachen.html", "Mitmachen", []),
     ("kontakt.html", "Kontakt", []),
 ]
-SECTION_OF = {"galerie.html": "aktuelles.html", "mitglieder.html": "ueber-uns.html", "koordination.html": "ueber-uns.html", "partner.html": "ueber-uns.html", "politisches-engagement.html": "was-wir-tun.html"}
+SECTION_OF = {"galerie.html": "aktuelles.html", "mitglieder.html": "ueber-uns.html", "team.html": "ueber-uns.html", "partner.html": "ueber-uns.html", "politisches-engagement.html": "was-wir-tun.html"}
 SECTION_OF.update({f"projekt-{p['slug']}.html": "projekte.html" for p in PROJEKTE})
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">'
@@ -197,7 +237,7 @@ def footer():
       <p>{contact_lines()}</p>
       <p>„Wir sind eine Gemeinschaft!“</p>
     </div>
-    <div><h3>Über ACoD</h3><ul><li><a href="ueber-uns.html">Wer wir sind</a></li><li><a href="mitglieder.html">Mitgliedsorganisationen</a></li><li><a href="koordination.html">Koordination</a></li><li><a href="partner.html">Partner</a></li><li><a href="politisches-engagement.html">Politisches Engagement</a></li></ul></div>
+    <div><h3>Über ACoD</h3><ul><li><a href="ueber-uns.html">Wer wir sind</a></li><li><a href="mitglieder.html">Mitgliedsorganisationen</a></li><li><a href="team.html">ACoD Team</a></li><li><a href="partner.html">Partner</a></li><li><a href="politisches-engagement.html">Politisches Engagement</a></li></ul></div>
     <div><h3>Projekte</h3><ul><li><a href="projekte.html#laufend">Laufende Projekte</a></li><li><a href="projekte.html#abgeschlossen">Abgeschlossene Projekte</a></li>{"".join(f'<li><a href="projekt-{p["slug"]}.html">{e(p["t"])}</a></li>' for p in PROJEKTE if p["s"] == "laufend")}</ul></div>
     <div><h3>Unterstützen</h3><ul><li><a href="spenden.html">Spenden</a></li><li><a href="mitmachen.html">Mitmachen</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="{VEREIN['facebook']}" {EXT}>Facebook</a></li></ul></div>
   </div>
@@ -236,7 +276,8 @@ def page_head(eyebrow, title, lead, crumbs):
 
 def project_card(p):
     done = p["s"] == "abgeschlossen"
-    art = f'<div class="project-art"><img src="{p["img"]}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"><span class="status done">Abgeschlossen</span></div>' if p.get("img") else \
+    label = ("Abgeschlossen" if done else "Laufend") + (f' · {e(p["laufzeit"])}' if p.get("laufzeit") else "")
+    art = f'<div class="project-art"><img src="{p["img"]}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"><span class="status{" done" if done else ""}">{label}</span></div>' if p.get("img") else \
         f'<div class="project-art {p["art"]}"><span class="status{" done" if done else ""}">{"Abgeschlossen" if done else "Laufend"}</span></div>'
     return f'''<a class="project" href="projekt-{p["slug"]}.html" data-status="{p["s"]}">
   {art}
@@ -262,6 +303,69 @@ def write_box(text="Schreiben Sie uns eine Nachricht über Facebook. Wir antwort
 LANGS = 'Geh wählen! · Vote! · Allez voter! · <span lang="ar" dir="rtl">تعالوا و انتخبوا</span>'
 
 
+# ---------------------------------------------------------------- ACI-Sitzungskalender
+# Die Stadt erlaubt kein Einbetten ihres Kalenders. Deshalb lesen wir die Sitzungstermine
+# beim Bauen aus dem Ratsinformationssystem und speichern sie in aci-termine.json.
+ACI_KALENDER = "https://sessionnet.owl-it.de/dortmund/bi/si0046.asp?__cjahr={jahr}&__cmonat=1&__canz=12&smccont=85&__osidat=d&__kgsgrnr=83&__cselect=65536"
+ACI_BASIS = "https://sessionnet.owl-it.de/dortmund/bi/"
+ACI_CACHE = Path(__file__).parent / "aci-termine.json"
+ACI = []
+
+
+def aci_termine():
+    import json, re, urllib.request, html as h
+    from datetime import date
+    heute = date.today()
+    termine = []
+    try:
+        for jahr in (heute.year, heute.year + 1):
+            req = urllib.request.Request(ACI_KALENDER.format(jahr=jahr), headers={"User-Agent": "Mozilla/5.0 (ACoD-Website)"})
+            t = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+            for row in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S | re.I):
+                m = re.search(r"dstart=(\d{8})T(\d{4})", row)
+                if not m:
+                    continue
+                d = m.group(1)
+                tag = date(int(d[:4]), int(d[4:6]), int(d[6:]))
+                info = [h.unescape(re.sub(r"<[^>]+>", "", x)).replace("\xa0", " ").strip() for x in re.findall(r'<li class="list-inline-item">(.*?)</li>', row, re.S)]
+                link = re.search(r'href="(si0057\.asp\?__ksinr=\d+)"', row)
+                termine.append({"datum": tag.isoformat(), "zeit": next((x for x in info if "Uhr" in x), ""),
+                                "ort": next((x for x in info if "Uhr" not in x), ""), "link": ACI_BASIS + link.group(1) if link else ""})
+        termine = sorted({x["datum"] + x["zeit"]: x for x in termine}.values(), key=lambda x: x["datum"])
+        ACI_CACHE.write_text(json.dumps(termine, ensure_ascii=False, indent=1))
+    except Exception as err:  # offline: letzter gespeicherter Stand
+        print("ACI-Kalender nicht erreichbar, nutze Cache:", err)
+        termine = json.loads(ACI_CACHE.read_text()) if ACI_CACHE.exists() else []
+    return [x for x in termine if x["datum"] >= heute.isoformat()]
+
+
+MONATE = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
+
+
+def aci_html(termine, anzahl=6):
+    if not termine:
+        return f'<p class="empty">Aktuell sind keine Sitzungen angekündigt. <a href="{ACI_KALENDER.format(jahr=2027)}" {EXT}>Zum Kalender der Stadt</a></p>'
+    out = []
+    for x in termine[:anzahl]:
+        y, m, d = x["datum"].split("-")
+        titel = f'<a href="{e(x["link"])}" {EXT}>Sitzung des ACI</a>' if x["link"] else "Sitzung des ACI"
+        out.append(f'<div class="event"><div class="event-date"><b>{d}</b><span>{MONATE[int(m) - 1]} {y}</span></div><div><h3>{titel}</h3><p>{e(x["zeit"])}{" · " if x["zeit"] and x["ort"] else ""}{e(x["ort"])}</p></div></div>')
+    return '<div class="events">' + "".join(out) + "</div>"
+
+
+def contact_politik():
+    rows = []
+    if POLITIK_TEL:
+        rows.append(f'<div><dt>Telefon</dt><dd><a href="tel:{e(POLITIK_TEL.replace(" ", ""))}">{e(POLITIK_TEL)}</a></dd></div>')
+    if POLITIK_MAIL:
+        rows.append(f'<div><dt>E-Mail</dt><dd><a href="mailto:{e(POLITIK_MAIL)}">{e(POLITIK_MAIL)}</a></dd></div>')
+    return f'<dl class="contact-list">{"".join(rows)}</dl>' if rows else ""
+
+
+def programm_html():
+    return '<div class="programm">' + "".join(f'<div class="plank"><span class="nr">{i}</span><h3>{e(t)}</h3><p>{e(x)}</p></div>' for i, (t, x) in enumerate(WAHLPROGRAMM, 1)) + "</div>"
+
+
 def theme_href(t):
     return t.get("href") or f"was-wir-tun.html#{t['id']}"
 
@@ -273,11 +377,11 @@ def themes_grid():
     <div class="stack" style="gap:.6rem">
       <p class="eyebrow">Politische Teilhabe</p>
       <h3>{e(pol["t"])}</h3>
-      <p>ACoD ist als Wahlliste der Afrikanischen Community angetreten, als <b>Liste 4</b> bei der Integrationsratswahl am 13. September 2020. Seit 2025 sind wir mit Biraan S. N. J. Bah stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration (ACI) vertreten. Wir bringen die Anliegen afrikanischer Familien dorthin, wo in Dortmund über Integration entschieden wird.</p>
+      <p>ACoD ist 2020 und 2025 als <b>Liste 4</b> angetreten. Seit 2025 sind wir mit Biraan S. N. J. Bah stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration (ACI) vertreten, mit einem Mandat bis 2030. Wir bringen die Anliegen afrikanischer Familien dorthin, wo in Dortmund über Integration entschieden wird.</p>
       <p class="langs" lang="mul">{LANGS}</p>
       <span class="more">Mehr zum politischen Engagement →</span>
     </div>
-    <span class="council-badge" aria-hidden="true"><span>Liste</span><b>4</b><small>Integrationsratswahl 2020</small></span>
+    <span class="council-badge" aria-hidden="true"><span>Liste</span><b>4</b><small>2020 · 2025</small></span>
   </a>'''
     cards = "".join(f'<a class="theme" href="{theme_href(t)}"><h3>{e(t["t"])}</h3><p>{e(t["kurz"])}</p><span class="more">Mehr erfahren →</span></a>' for t in rest)
     join = '<a class="theme join" href="mitmachen.html"><h3>Mitmachen</h3><p>In jedem Schwerpunkt freuen wir uns über Menschen, die mit anpacken.</p><span class="more">So machen Sie mit →</span></a>'
@@ -307,8 +411,10 @@ def partner_card(p):
 # ---------------------------------------------------------------- Seiten
 def build():
     OUT.mkdir(exist_ok=True)
-    for old in ["vorstand.html", "transparenz.html", "termine.html", "projekt-afrika-tag.html", "projekt-frauen-staerken.html", "projekt-corona-hilfe.html", "projekt-fussball-verbindet.html", "integrationsrat.html"]:
+    for old in ["vorstand.html", "transparenz.html", "termine.html", "projekt-afrika-tag.html", "projekt-frauen-staerken.html", "projekt-corona-hilfe.html", "projekt-fussball-verbindet.html", "integrationsrat.html", "koordination.html"]:
         (OUT / old).unlink(missing_ok=True)
+    global ACI
+    ACI = aci_termine()
     laufend = [p for p in PROJEKTE if p["s"] == "laufend"]
     abgeschlossen = [p for p in PROJEKTE if p["s"] == "abgeschlossen"]
 
@@ -335,7 +441,7 @@ def build():
       <p class="eyebrow">Ein Netzwerk</p>
       <h2>ACoD verbindet Organisationen der afrikanischen Community</h2>
       <p class="lead">Unter dem Dach von ACoD arbeiten mehrere Vereine und Initiativen zusammen. Gemeinsam sind wir eine Stimme für die afrikanische Community in Dortmund.</p>
-      <div class="hero-actions" style="margin-top:.2rem"><a class="btn btn-green" href="mitglieder.html">Mitgliedsorganisationen</a><a class="btn btn-ghost" href="koordination.html" style="color:var(--green)">Koordination</a></div>
+      <div class="hero-actions" style="margin-top:.2rem"><a class="btn btn-green" href="mitglieder.html">Mitgliedsorganisationen</a><a class="btn btn-ghost" href="team.html" style="color:var(--green)">ACoD Team</a></div>
     </div>
   </div>
   <div class="section">
@@ -383,7 +489,7 @@ def build():
       <h2>Unser Weg</h2>
       <ol class="timeline">
         <li><b>13. September 2020</b><p><strong>ACoD tritt als Liste 4 an.</strong> Bei der Integrationsratswahl der Stadt Dortmund kandidiert ACoD als Wahlliste der Afrikanischen Community: „Wir sind eine Gemeinschaft!“</p></li>
-        <li><b>14. September 2025</b><p><strong>Neue Wahlperiode im ACI.</strong> Bei der Wahl zum Ausschuss für Chancengerechtigkeit und Integration der Stadt Dortmund wird ACoD-Mitglied Biraan S. N. J. Bah stimmberechtigtes Mitglied.</p></li>
+        <li><b>14. September 2025</b><p><strong>Wieder Liste 4: „Gemeinsam gestalten!“</strong> Bei der Wahl zum Ausschuss für Chancengerechtigkeit und Integration wird ACoD-Mitglied Biraan S. N. J. Bah stimmberechtigtes Mitglied. Das Mandat läuft über fünf Jahre bis 2030.</p></li>
         <li><b>17. Dezember 2025</b><p><strong>Der ACI nimmt seine Arbeit auf.</strong> ACoD bringt die Anliegen der afrikanischen Community direkt in den Ausschuss ein.</p></li>
         <li><b>Heute</b><p>Als Netzwerk mehrerer Organisationen engagieren wir uns in Politik, Beratung, Bildung, Kultur, Sport und für nachhaltige Integration.</p></li>
       </ol>
@@ -393,7 +499,7 @@ def build():
     <h2>Mehr über ACoD</h2>
     <div class="cards3">
       <a class="card" href="mitglieder.html" style="text-decoration:none;color:inherit"><h3>Mitgliedsorganisationen</h3><p>Die Vereine und Initiativen, die ACoD tragen.</p><span class="more">Ansehen →</span></a>
-      <a class="card" href="koordination.html" style="text-decoration:none;color:inherit"><h3>Koordination</h3><p>Die Menschen, die ACoD ehrenamtlich koordinieren und vertreten.</p><span class="more">Ansehen →</span></a>
+      <a class="card" href="team.html" style="text-decoration:none;color:inherit"><h3>ACoD Team</h3><p>Die Menschen, die ACoD ehrenamtlich koordinieren und vertreten.</p><span class="more">Ansehen →</span></a>
       <a class="card" href="partner.html" style="text-decoration:none;color:inherit"><h3>Partner</h3><p>Mit wem wir in Dortmund zusammenarbeiten.</p><span class="more">Ansehen →</span></a>
     </div>
   </div>
@@ -403,7 +509,7 @@ def build():
     if MITGLIEDER:
         liste = '<div class="members">' + "".join(
             f'<a class="member" href="{e(u)}" {EXT}><h3>{e(n)}</h3><p>{e(d)}</p><span class="more">Website ansehen ↗</span></a>' if u else
-            f'<div class="member"><h3>{e(n)}</h3><p>{e(d)}</p></div>' for n, u, d in MITGLIEDER) + "</div>"
+            f'<div class="member"><h3>{e(n)}</h3><p>{e(d or "Mitgliedsorganisation von ACoD in Dortmund.")}</p><span class="tbd-link">Website folgt in Kürze</span></div>' for n, u, d in MITGLIEDER) + "</div>"
         zahl = f'<p class="lead">{len(MITGLIEDER)} Organisationen arbeiten unter dem Dach von ACoD zusammen.</p>'
     else:
         liste = '<div class="box"><h3>Unsere Mitglieder stellen sich vor</h3><p class="empty">Die Übersicht unserer Mitgliedsorganisationen mit Links zu ihren Seiten wird gerade zusammengestellt.</p></div>'
@@ -423,21 +529,29 @@ def build():
   </div>
 </div>''', "Mitgliedsorganisationen im Netzwerk ACoD – Afrikanische Community in Dortmund.")
 
-    # Koordination
-    page("koordination.html", "Koordination", page_head("Über ACoD", "Koordination",
+    # ACoD Team
+    bah = next(p for p in KOORDINATION if p["name"] == "Biraan S. N. J. Bah")
+    page("team.html", "ACoD Team", page_head("Über ACoD", "ACoD Team",
          "ACoD hat keine Geschäftsführung. Ein ehrenamtliches Team koordiniert das Netzwerk und vertritt es in Politik und Öffentlichkeit.",
-         [("index.html", "Start"), ("ueber-uns.html", "Über ACoD"), (None, "Koordination")]) + f'''
+         [("index.html", "Start"), ("ueber-uns.html", "Über ACoD"), (None, "ACoD Team")]) + f'''
 <div class="wrap">
   <div class="section"><div class="team roles">{"".join(person_card(p) for p in KOORDINATION)}</div></div>
-  <div class="section two-col">
-    <div class="prose">
+  <div class="section two-col" id="politik">
+    <div class="stack">
       <h2>Vertretung in der Politik</h2>
-      <p>Biraan S. N. J. Bah vertritt ACoD als stimmberechtigtes Mitglied im Ausschuss für Chancengerechtigkeit und Integration (ACI) der Stadt Dortmund. Dort bringt er die Anliegen der afrikanischen Community in Rat und Verwaltung ein.</p>
-      <p><a href="politisches-engagement.html">Mehr zu unserem politischen Engagement →</a></p>
+      <p class="lead">Biraan S. N. J. Bah vertritt ACoD als stimmberechtigtes Mitglied im Ausschuss für Chancengerechtigkeit und Integration (ACI) der Stadt Dortmund. Dort bringt er die Anliegen der afrikanischen Community in Rat und Verwaltung ein.</p>
+      {contact_politik()}
+      <h3 style="margin-top:.6rem">Nächste Sitzungen des ACI</h3>
+      <p class="empty">Die Sitzungen sind öffentlich. Ihr könnt teilnehmen und erleben, wie eure Anliegen beraten werden.</p>
+      {aci_html(ACI)}
+      <p><a href="{ACI_KALENDER.format(jahr=2027)}" {EXT}>Alle Termine im Ratsinformationssystem der Stadt ↗</a></p>
     </div>
-    {write_box("Sie möchten jemanden aus der Koordination erreichen? Schreiben Sie uns.")}
+    <aside class="stack">
+      <div class="box vertretung"><p class="eyebrow">Unsere Vertretung im ACI</p>{person_card(bah)}</div>
+      {write_box("Sie möchten jemanden aus dem ACoD Team erreichen? Schreiben Sie uns.")}
+    </aside>
   </div>
-</div>''', "Koordination von ACoD: Sprecher, stellvertretender Sprecher, politischer Vertreter, Kulturbeauftragter sowie IT & Support.")
+</div>''', "Das ACoD Team: Sprecher, Stellvertretung, Koordination, politischer Vertreter im ACI, Schatzmeister, Jugendkoordination, Kultur sowie IT, Support & Marketing.")
 
     # Partner
     page("partner.html", "Partner", page_head("Über ACoD", "Unsere Partner",
@@ -472,36 +586,46 @@ def build():
 
     # Politisches Engagement
     bah = next(p for p in KOORDINATION if p["name"] == "Biraan S. N. J. Bah")
+    kand = next(p for p in PROJEKTE if p["slug"] == "aci-wahl-2025")["kandidaten"]
     page("politisches-engagement.html", "Politisches Engagement", page_head("Was wir tun", "Politisches Engagement",
-         "Unsere Stimme in der Dortmunder Stadtpolitik: 2020 als Liste 4 im Integrationsrat, seit 2025 stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration.",
+         "Unsere Stimme in der Dortmunder Stadtpolitik: 2020 und 2025 als Liste 4 angetreten, seit 2025 stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration.",
          [("index.html", "Start"), ("was-wir-tun.html", "Was wir tun"), (None, "Politisches Engagement")]) + f'''
 <div class="wrap">
   <div class="section two-col">
     <div class="prose">
-      <p class="eyebrow">Seit 2025</p>
+      <p><span class="status-tag">Laufend · Mandat 2025–2030</span></p>
       <h2>ACoD im Ausschuss für Chancengerechtigkeit und Integration</h2>
-      <p>Am 14. September 2025 hat Dortmund den Ausschuss für Chancengerechtigkeit und Integration (ACI) gewählt. Er vertritt die Interessen der Menschen mit Einwanderungsgeschichte, berät Rat und Verwaltung der Stadt und entscheidet über die Förderung von Integrationsprojekten. Am 17. Dezember 2025 hat er seine Arbeit aufgenommen.</p>
-      <p>ACoD ist dort mit Biraan S. N. J. Bah als stimmberechtigtem Mitglied vertreten.</p>
-      <h2>Wofür wir uns einsetzen</h2>
-      <ul class="goals">
-        <li>Mehr Beratung in afrikanischen Sprachen, Englisch und Französisch bei Ämtern</li>
-        <li>Faire Chancen in Schule, Ausbildung und auf dem Arbeitsmarkt</li>
-        <li>Schnellere Anerkennung ausländischer Abschlüsse</li>
-        <li>Eine klare Haltung gegen Rassismus und Diskriminierung</li>
-        <li>Räume und Förderung für Vereine der afrikanischen Community</li>
-      </ul>
+      <p>Am 14. September 2025 hat Dortmund den Ausschuss für Chancengerechtigkeit und Integration (ACI) gewählt. ACoD ist dabei erneut als <b>Liste 4</b> angetreten, unter dem Motto „Gemeinsam gestalten!“. Seitdem vertritt Biraan S. N. J. Bah die afrikanische Community als stimmberechtigtes Mitglied im Ausschuss. Das Mandat läuft über die Wahlperiode von fünf Jahren bis 2030.</p>
+      <p>Der ACI vertritt die Interessen der Menschen mit Einwanderungsgeschichte, berät Rat und Verwaltung der Stadt und entscheidet über die Förderung von Integrationsprojekten. Am 17. Dezember 2025 hat er seine Arbeit aufgenommen.</p>
+      <h3>Unsere Kandidierenden 2025</h3>
+      <ul class="chips">{"".join(f"<li>{e(k)}</li>" for k in kand)}</ul>
     </div>
     <aside class="stack">
-      <div class="box vertretung"><p class="eyebrow">Unsere Vertretung</p>{person_card(bah)}</div>
+      <div class="box vertretung"><p class="eyebrow">Unsere Vertretung im ACI</p>{person_card(bah)}{contact_politik()}</div>
       <div class="box"><h3>Der ACI bei der Stadt Dortmund</h3><p class="empty">Sitzungen, Mitglieder und Förderrichtlinien des Ausschusses.</p><a class="btn btn-green" href="{PARTNER[1]["url"]}" {EXT}>Zur Seite der Stadt</a></div>
     </aside>
+  </div>
+  <div class="section">
+    <figure class="flyer"><img src="assets/img/flyer-aci-wahl-2025.jpg" alt="Wahlplakat 2025: Liste 4, ACoD-Liste wählen, Gemeinsam gestalten, mit den Kandidierenden Gina Suzama, Bintou Bojang, Glen Akama Eseme, Biraan Bah, Condé Karamba und Ejike Anthony" width="960" height="531"><figcaption>Unser Wahlaufruf zur Wahl am 14. September 2025 · Geh wählen! · Vote! · Allez voter!</figcaption></figure>
+  </div>
+  <div class="section" id="wahlprogramm">
+    <div class="stack" style="gap:.4rem"><p class="eyebrow">Liste 4 · 2025</p><h2>Unser Wahlprogramm</h2><p class="lead">Dafür setzen wir uns in der Wahlperiode bis 2030 im Ausschuss ein.</p></div>
+    {programm_html()}
+  </div>
+  <div class="section two-col" id="termine">
+    <div class="stack">
+      <h2>Nächste Sitzungen des ACI</h2>
+      <p class="lead">Die Sitzungen des Ausschusses sind öffentlich. Ihr könnt teilnehmen und erleben, wie eure Anliegen beraten werden.</p>
+      <p><a href="{ACI_KALENDER.format(jahr=2027)}" {EXT}>Alle Termine im Ratsinformationssystem der Stadt ↗</a></p>
+    </div>
+    {aci_html(ACI)}
   </div>
   <div class="section two-col">
     <figure class="flyer"><img src="assets/img/flyer-integrationsratswahl-2020.jpg" alt="Wahlplakat: ACoD im Integrationsrat der Stadt Dortmund, die Wahlliste der Afrikanischen Community in Dortmund, Liste 4, Integrationsratswahl am 13. September 2020" width="960" height="448"><figcaption>Unser Wahlaufruf zur Integrationsratswahl am 13. September 2020</figcaption></figure>
     <div class="prose">
-      <p class="eyebrow">2020</p>
-      <h2>Liste 4 bei der Integrationsratswahl</h2>
-      <p>Am 13. September 2020 ist ACoD als Wahlliste der Afrikanischen Community zur Integrationsratswahl der Stadt Dortmund angetreten, unter dem Motto „Wir sind eine Gemeinschaft!“. Damit hat die afrikanische Community zum ersten Mal mit einer eigenen Liste kandidiert.</p>
+      <p><span class="status-tag done">Abgeschlossen · 2020</span></p>
+      <h2>Liste 4 bei der Integrationsratswahl 2020</h2>
+      <p>Am 13. September 2020 ist ACoD als Wahlliste der Afrikanischen Community zur Integrationsratswahl der Stadt Dortmund angetreten, unter dem Motto „Wir sind eine Gemeinschaft!“. Aus dieser Kandidatur ist das Netzwerk ACoD entstanden.</p>
       <p class="langs" lang="mul">{LANGS}</p>
     </div>
   </div>
@@ -510,7 +634,7 @@ def build():
     <div class="partners">{partner_card(PARTNER[1])}{partner_card(PARTNER[2])}</div>
   </div>
 </div>
-{cta("Ihre Anliegen gehören in die Stadtpolitik", "Was muss sich in Dortmund ändern? Schreiben Sie uns, wir tragen es in den Ausschuss.", VEREIN["messenger"], "Anliegen schicken", ext=True)}''', "Politisches Engagement von ACoD: Liste 4 bei der Integrationsratswahl 2020, seit 2025 stimmberechtigt im Ausschuss für Chancengerechtigkeit und Integration Dortmund.")
+{cta("Ihre Anliegen gehören in die Stadtpolitik", "Was muss sich in Dortmund ändern? Schreiben Sie uns, wir tragen es in den Ausschuss.", VEREIN["messenger"], "Anliegen schicken", ext=True)}''', "Politisches Engagement von ACoD: Liste 4 bei den Wahlen 2020 und 2025, Mandat im Ausschuss für Chancengerechtigkeit und Integration Dortmund bis 2030, Wahlprogramm und Sitzungstermine.")
 
     # Projekte
     page("projekte.html", "Projekte", page_head("Projekte", "Unsere Projekte",
@@ -531,7 +655,7 @@ def build():
         done = p["s"] == "abgeschlossen"
         tun = "".join(f"<li>{e(x)}</li>" for x in p["tun"])
         ziele = "".join(f"<li>{e(x)}</li>" for x in p["ziele"])
-        art = f'<img src="{p["img"]}" alt="Wahlplakat zur Integrationsratswahl 2020" style="width:100%;border-radius:16px">' if p.get("img") else \
+        art = f'<img src="{p["img"]}" alt="Wahlplakat zum Projekt {e(p["t"])}" style="width:100%;border-radius:16px">' if p.get("img") else \
             f'<div class="detail-art {p["art"]}" role="img" aria-label="Musterbild zum Projekt {e(p["t"])}"><span class="status">Laufend</span></div>'
         support = (f'<div class="box"><h3>Mitmachen</h3><p class="empty">{e(p["mitmachen"])}</p><a class="btn btn-donate" href="{VEREIN["messenger"]}" {EXT}>Nachricht schreiben</a></div>'
                    f'<div class="box"><h3>Unterstützen</h3><p class="empty">Ihre Spende hilft diesem Projekt direkt.</p><a class="btn btn-green" href="spenden.html">Spenden</a></div>') if not done else \
@@ -546,9 +670,11 @@ def build():
       <h2>Ausgangslage</h2><p>{e(p["lage"])}</p>
       <h2>{"Was wir gemacht haben" if done else "Was wir tun"}</h2><ul>{tun}</ul>
       <h2>{"Was daraus geworden ist" if done else "Was wir erreichen wollen"}</h2><ul class="goals">{ziele}</ul>
+      {f'<h2>Unsere Kandidierenden</h2><ul class="chips">{"".join(f"<li>{e(k)}</li>" for k in p["kandidaten"])}</ul>' if p.get("kandidaten") else ""}
+      {f'<h2 id="wahlprogramm">Unser Wahlprogramm</h2>{programm_html()}' if p.get("programm") else ""}
     </div>
     <aside class="aside">
-      <div class="box"><h3>Auf einen Blick</h3><dl class="kv"><dt>Status</dt><dd>{"Abgeschlossen" if done else "Laufend"}</dd><dt>Bereich</dt><dd>{e(p["cat"])}</dd><dt>Ort</dt><dd>Dortmund</dd></dl></div>
+      <div class="box"><h3>Auf einen Blick</h3><dl class="kv"><dt>Status</dt><dd>{"Abgeschlossen" if done else "Laufend"}</dd>{f'<dt>Laufzeit</dt><dd>{e(p["laufzeit"])}</dd>' if p.get("laufzeit") else ""}<dt>Bereich</dt><dd>{e(p["cat"])}</dd><dt>Ort</dt><dd>Dortmund</dd></dl></div>
       {support}
     </aside>
   </div>

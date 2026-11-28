@@ -368,3 +368,34 @@ h1, h2, h3 { letter-spacing: -.015em; }
 /* Aktions-Buttons: Ocker mit schwarzer Schrift, lesbar auf hellen und dunklen Flächen */
 .btn-donate { background: var(--saffron); color: #141414; }
 .logo-text { white-space: nowrap; }
+
+/* Rot als zweiter Vereinsakzent */
+:root { --red: #C8102E; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --red: #F0525F; } }
+:root[data-theme="dark"] { --red: #F0525F; }
+.eyebrow { color: var(--red); }
+.hero .eyebrow, .page-head .eyebrow { color: var(--saffron); }
+.person .role { color: var(--red); }
+.timeline li::before { background: var(--red); }
+.status::before { background: var(--red); }
+.theme:nth-child(3n+2) { border-top-color: var(--red); }
+.pattern { background: repeating-linear-gradient(90deg, var(--ink) 0 64px, var(--red) 64px 72px, var(--ink) 72px 136px, var(--saffron) 136px 144px); }
+.goals li::before { background: var(--red); }
+.status-tag { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .04em; padding: .25rem .7rem; border-radius: 99px; background: var(--red); color: #FFFFFF; }
+.status-tag.done { background: var(--line); color: var(--ink); }
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.chips li { border: 1.5px solid var(--ink); border-radius: 99px; padding: .3rem .85rem; font-weight: 600; font-size: .95rem; }
+.programm { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 900px) { .programm { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .programm { grid-template-columns: 1fr; } }
+.plank { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: 12px; padding: 1.1rem 1.2rem; display: grid; gap: .35rem; align-content: start; }
+.plank .nr { font: 800 .85rem var(--font-display); color: var(--red); }
+.plank h3 { font-size: 1.05rem; }
+.plank p { color: var(--muted); font-size: .95rem; }
+.prose .plank p, .prose .programm { color: var(--muted); }
+.tbd-link { font-size: .85rem; color: var(--muted); font-style: italic; }
+.vertretung .contact-list { margin-top: .4rem; }
+.prose ul.chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; }
+.prose ul.chips li { color: var(--ink); }
+.roles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 860px) { .roles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
