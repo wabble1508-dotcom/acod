@@ -127,7 +127,7 @@ WAHLPROGRAMM = [
 ]
 
 # Kontakt des politischen Vertreters (erscheint, sobald eingetragen)
-POLITIK_TEL = ""
+POLITIK_TEL = "+49 1575 2544199"
 POLITIK_MAIL = ""
 
 # Keine Geschäftsführung: ACoD wird ehrenamtlich koordiniert.
@@ -140,7 +140,7 @@ KOORDINATION = [
     {"rolle": "Schatzmeister/in", "name": "", "foto": "", "text": "Verantwortet Finanzen, Kasse und Spenden des Netzwerks."},
     {"rolle": "Jugendkoordination", "name": "", "foto": "", "text": "Koordiniert die Angebote für Jugendliche und ist ihre Ansprechperson."},
     {"rolle": "Kulturbeauftragte/r", "name": "", "foto": "", "text": "Plant Feste, Begegnungen und kulturelle Angebote."},
-    {"rolle": "IT, Support & Marketing", "name": "", "foto": "", "text": "Kümmert sich um Website, Social Media, Marketing und digitale Werkzeuge."},
+    {"rolle": "IT, Support & Marketing", "name": "Pankaj Mondjal", "foto": "pankaj-mondjal.jpg", "text": "Kümmert sich um Website, Social Media, Marketing und digitale Werkzeuge.", "mail": "info@ps-professional-solutions.de", "web": "https://ps-professional-solutions.de/"},
 ]
 
 # ---------------------------------------------------------------- Mitgliedsorganisationen
@@ -400,7 +400,9 @@ def person_card(p):
     pic = f'<img class="avatar" src="assets/img/team/{e(p["foto"])}" alt="{e(p["name"])}" style="object-fit:cover">' if p.get("foto") else \
         f'<div class="avatar" aria-hidden="true">{e(initials(p["name"])) if p["name"] else SILHOUETTE}</div>'
     name = f'<b>{e(p["name"])}</b>' if p["name"] else '<b class="tbd">Wird in Kürze vorgestellt</b>'
-    return f'<div class="person">{pic}<span class="role">{e(p["rolle"])}</span>{name}<p class="empty">{e(p["text"])}</p></div>'
+    kontakt = "".join([f'<a href="mailto:{e(p["mail"])}">{e(p["mail"])}</a>' if p.get("mail") else "",
+                       f'<a href="{e(p["web"])}" {EXT}>{e(p["web"].split("//")[1].strip("/"))}</a>' if p.get("web") else ""])
+    return f'<div class="person">{pic}<span class="role">{e(p["rolle"])}</span>{name}<p class="empty">{e(p["text"])}</p>{f"<p class=\"pcontact\">{kontakt}</p>" if kontakt else ""}</div>'
 
 
 def partner_card(p):
